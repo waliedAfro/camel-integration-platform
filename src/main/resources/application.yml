@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: camel-integration-platform
+  main:
+    web-application-type: none
+
+camel:
+  main:
+    run-controller: true
+
+demo:
+  timer:
+    period: 5000
+    repeat-count: 3
+  input-dir: data/input
+  output-dir: data/output
