@@ -12,6 +12,7 @@ public class DeclarationRoutes extends RouteBuilder {
     @Override
     public void configure() throws Exception {
 
+       
         configureChoice();
 
         // FILTER

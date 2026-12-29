@@ -1,16 +1,27 @@
 spring:
   application:
     name: camel-integration-platform
+
   main:
-    web-application-type: none
+    web-application-type: servlet
+
+server:
+  address: 127.0.0.1
+  port: 8088
 
 camel:
   main:
     run-controller: true
 
+cxf:
+  path: /services
+
 demo:
   timer:
     period: 5000
     repeat-count: 3
+  service:
+    country-url: http://127.0.0.1:${server.port}/mock/service/country
+    tax-url: http://127.0.0.1:${server.port}/services
   input-dir: data/input
   output-dir: data/output
